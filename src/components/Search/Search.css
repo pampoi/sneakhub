@@ -1,0 +1,367 @@
+.search-container {
+  position: relative;
+  flex: 1;
+  max-width: 500px;
+}
+
+.search-form {
+  width: 100%;
+}
+
+.search-input-wrapper {
+  position: relative;
+  display: flex;
+  align-items: center;
+}
+
+.search-input {
+  width: 100%;
+  padding: 0.75rem 1rem 0.75rem 2.5rem;
+  border: 2px solid var(--gray-300);
+  border-radius: 25px;
+  font-size: 0.95rem;
+  background: var(--white);
+  transition: all 0.3s ease;
+  outline: none;
+}
+
+.search-input:focus {
+  border-color: var(--primary);
+  box-shadow: 0 0 0 3px rgba(230, 57, 70, 0.1);
+}
+
+.search-submit {
+  position: absolute;
+  left: 0.75rem;
+  background: none;
+  border: none;
+  font-size: 1rem;
+  color: var(--gray-500);
+  cursor: pointer;
+  padding: 0;
+}
+
+.search-clear {
+  position: absolute;
+  right: 0.75rem;
+  background: none;
+  border: none;
+  font-size: 1rem;
+  color: var(--gray-500);
+  cursor: pointer;
+  padding: 0;
+  transition: color 0.3s ease;
+}
+
+.search-clear:hover {
+  color: var(--danger);
+}
+
+/* Search Dropdown */
+.search-dropdown {
+  position: absolute;
+  top: 100%;
+  left: 0;
+  right: 0;
+  background: var(--white);
+  border-radius: 12px;
+  box-shadow: var(--shadow-xl);
+  margin-top: 0.5rem;
+  max-height: 500px;
+  overflow-y: auto;
+  z-index: 1000;
+  border: 1px solid var(--gray-200);
+}
+
+/* Section Headers */
+.section-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1rem 1.5rem 0.5rem;
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: var(--gray-600);
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.clear-recent {
+  background: none;
+  border: none;
+  color: var(--primary);
+  font-size: 0.8rem;
+  cursor: pointer;
+  padding: 0;
+}
+
+.clear-recent:hover {
+  text-decoration: underline;
+}
+
+/* Suggestions */
+.suggestions-list {
+  padding: 0.5rem 0;
+}
+
+.suggestion-item {
+  display: flex;
+  align-items: center;
+  padding: 0.75rem 1.5rem;
+  cursor: pointer;
+  transition: background-color 0.2s ease;
+  border-bottom: 1px solid var(--gray-100);
+}
+
+.suggestion-item:last-child {
+  border-bottom: none;
+}
+
+.suggestion-item:hover {
+  background: var(--gray-50);
+}
+
+.suggestion-image {
+  width: 40px;
+  height: 40px;
+  object-fit: cover;
+  border-radius: 6px;
+  margin-right: 1rem;
+}
+
+.suggestion-info {
+  flex: 1;
+}
+
+.suggestion-name {
+  font-weight: 500;
+  color: var(--dark);
+  margin-bottom: 0.25rem;
+  font-size: 0.9rem;
+}
+
+.suggestion-category {
+  font-size: 0.8rem;
+  color: var(--gray-500);
+  margin-bottom: 0.25rem;
+}
+
+.suggestion-price {
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: var(--primary);
+}
+
+.suggestion-arrow {
+  color: var(--gray-400);
+  font-size: 1.1rem;
+  margin-left: 0.5rem;
+}
+
+/* Recent Searches */
+.recent-searches-list {
+  padding: 0.5rem 0;
+}
+
+.recent-search-item {
+  display: flex;
+  align-items: center;
+  padding: 0.75rem 1.5rem;
+  cursor: pointer;
+  transition: background-color 0.2s ease;
+  border-bottom: 1px solid var(--gray-100);
+}
+
+.recent-search-item:last-child {
+  border-bottom: none;
+}
+
+.recent-search-item:hover {
+  background: var(--gray-50);
+}
+
+.recent-icon {
+  margin-right: 0.75rem;
+  color: var(--gray-500);
+  font-size: 0.9rem;
+}
+
+.recent-term {
+  color: var(--gray-700);
+  font-size: 0.9rem;
+}
+
+/* No Results */
+.no-results {
+  display: flex;
+  align-items: center;
+  padding: 2rem 1.5rem;
+  text-align: center;
+}
+
+.no-results-icon {
+  font-size: 2rem;
+  margin-right: 1rem;
+}
+
+.no-results-text {
+  flex: 1;
+  text-align: left;
+}
+
+.no-results-text div:first-child {
+  font-weight: 500;
+  color: var(--dark);
+  margin-bottom: 0.5rem;
+}
+
+.no-results-suggestion {
+  font-size: 0.9rem;
+  color: var(--gray-600);
+}
+
+.no-results-suggestion a {
+  color: var(--primary);
+  text-decoration: none;
+}
+
+.no-results-suggestion a:hover {
+  text-decoration: underline;
+}
+
+/* Quick Categories */
+.quick-categories {
+  border-top: 1px solid var(--gray-200);
+}
+
+.categories-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 0.5rem;
+  padding: 1rem 1.5rem;
+}
+
+.quick-category {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 0.75rem 0.5rem;
+  background: var(--gray-50);
+  border-radius: 8px;
+  text-decoration: none;
+  color: var(--gray-700);
+  font-size: 0.8rem;
+  font-weight: 500;
+  transition: all 0.3s ease;
+  text-align: center;
+}
+
+.quick-category:hover {
+  background: var(--primary);
+  color: var(--white);
+  transform: translateY(-2px);
+}
+
+.category-icon {
+  font-size: 1.2rem;
+  margin-bottom: 0.5rem;
+}
+
+/* Search Tips */
+.search-tips {
+  border-top: 1px solid var(--gray-200);
+  padding: 1rem 1.5rem;
+  background: var(--gray-50);
+  border-bottom-left-radius: 12px;
+  border-bottom-right-radius: 12px;
+}
+
+.tips-header {
+  font-size: 0.8rem;
+  font-weight: 600;
+  color: var(--gray-600);
+  margin-bottom: 0.5rem;
+}
+
+.tips-list {
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+}
+
+.tips-list span {
+  font-size: 0.75rem;
+  color: var(--gray-500);
+  position: relative;
+  padding-left: 1rem;
+}
+
+.tips-list span::before {
+  content: '•';
+  position: absolute;
+  left: 0.5rem;
+  color: var(--gray-400);
+}
+
+/* Scrollbar Styling */
+.search-dropdown::-webkit-scrollbar {
+  width: 6px;
+}
+
+.search-dropdown::-webkit-scrollbar-track {
+  background: var(--gray-100);
+  border-radius: 0 12px 12px 0;
+}
+
+.search-dropdown::-webkit-scrollbar-thumb {
+  background: var(--gray-400);
+  border-radius: 3px;
+}
+
+.search-dropdown::-webkit-scrollbar-thumb:hover {
+  background: var(--gray-500);
+}
+
+/* Mobile Responsive */
+@media (max-width: 768px) {
+  .search-container {
+    max-width: none;
+    margin: 0 1rem;
+  }
+
+  .search-dropdown {
+    position: fixed;
+    top: 80px;
+    left: 1rem;
+    right: 1rem;
+    max-height: calc(100vh - 100px);
+  }
+
+  .categories-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .suggestion-item {
+    padding: 1rem;
+  }
+
+  .section-header {
+    padding: 1rem 1rem 0.5rem;
+  }
+}
+
+/* Animation for dropdown */
+@keyframes slideDown {
+  from {
+    opacity: 0;
+    transform: translateY(-10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.search-dropdown {
+  animation: slideDown 0.2s ease-out;
+}

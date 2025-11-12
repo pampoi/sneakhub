@@ -1,0 +1,332 @@
+/* Skeleton Loading Animation */
+@keyframes skeleton-pulse {
+  0% {
+    background-color: var(--gray-200);
+  }
+  50% {
+    background-color: var(--gray-300);
+  }
+  100% {
+    background-color: var(--gray-200);
+  }
+}
+
+[data-theme="dark"] {
+  animation: skeleton-pulse-dark 1.5s ease-in-out infinite;
+}
+
+@keyframes skeleton-pulse-dark {
+  0% {
+    background-color: var(--gray-700);
+  }
+  50% {
+    background-color: var(--gray-600);
+  }
+  100% {
+    background-color: var(--gray-700);
+  }
+}
+
+/* Base Skeleton Styles */
+.skeleton {
+  animation: skeleton-pulse 1.5s ease-in-out infinite;
+  border-radius: 4px;
+}
+
+.skeleton-line {
+  height: 12px;
+  margin-bottom: 8px;
+  border-radius: 6px;
+  animation: skeleton-pulse 1.5s ease-in-out infinite;
+}
+
+[data-theme="dark"] .skeleton-line {
+  animation: skeleton-pulse-dark 1.5s ease-in-out infinite;
+}
+
+/* Product Card Skeleton */
+.skeleton-product-card {
+  background: var(--card-bg);
+  border-radius: 12px;
+  box-shadow: var(--shadow);
+  overflow: hidden;
+  height: 100%;
+}
+
+.skeleton-image {
+  width: 100%;
+  height: 250px;
+  animation: skeleton-pulse 1.5s ease-in-out infinite;
+  border-radius: 0;
+}
+
+[data-theme="dark"] .skeleton-image {
+  animation: skeleton-pulse-dark 1.5s ease-in-out infinite;
+}
+
+.skeleton-content {
+  padding: 1.5rem;
+}
+
+.skeleton-title {
+  height: 20px;
+  width: 80%;
+  margin-bottom: 12px;
+}
+
+.skeleton-rating {
+  height: 16px;
+  width: 60%;
+  margin-bottom: 12px;
+}
+
+.skeleton-description {
+  height: 14px;
+  width: 90%;
+  margin-bottom: 8px;
+}
+
+.skeleton-description:nth-child(4) {
+  width: 70%;
+  margin-bottom: 1rem;
+}
+
+.skeleton-footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: 1rem;
+}
+
+.skeleton-price {
+  height: 24px;
+  width: 40%;
+}
+
+.skeleton-button {
+  width: 80px;
+  height: 40px;
+  border-radius: 8px;
+  animation: skeleton-pulse 1.5s ease-in-out infinite;
+}
+
+[data-theme="dark"] .skeleton-button {
+  animation: skeleton-pulse-dark 1.5s ease-in-out infinite;
+}
+
+/* Product List Skeleton */
+.skeleton-product-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+  gap: 2rem;
+  margin-bottom: 3rem;
+}
+
+/* Product Detail Skeleton */
+.skeleton-product-detail {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 4rem;
+  margin-bottom: 4rem;
+  background: var(--card-bg);
+  padding: 2rem;
+  border-radius: 12px;
+  box-shadow: var(--shadow);
+}
+
+.skeleton-detail-image {
+  width: 100%;
+  height: 500px;
+  border-radius: 12px;
+  animation: skeleton-pulse 1.5s ease-in-out infinite;
+}
+
+[data-theme="dark"] .skeleton-detail-image {
+  animation: skeleton-pulse-dark 1.5s ease-in-out infinite;
+}
+
+.skeleton-detail-content {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+.skeleton-detail-title {
+  height: 32px;
+  width: 70%;
+}
+
+.skeleton-detail-price {
+  height: 40px;
+  width: 40%;
+}
+
+.skeleton-detail-description {
+  height: 14px;
+  width: 100%;
+  margin-bottom: 8px;
+}
+
+.skeleton-detail-description:nth-child(4) {
+  width: 90%;
+}
+
+.skeleton-detail-description:nth-child(5) {
+  width: 80%;
+}
+
+.skeleton-size-options {
+  display: flex;
+  gap: 0.5rem;
+  flex-wrap: wrap;
+  margin-top: 0.5rem;
+}
+
+.skeleton-size-option {
+  width: 50px;
+  height: 40px;
+  border-radius: 6px;
+  animation: skeleton-pulse 1.5s ease-in-out infinite;
+}
+
+[data-theme="dark"] .skeleton-size-option {
+  animation: skeleton-pulse-dark 1.5s ease-in-out infinite;
+}
+
+.skeleton-action-buttons {
+  display: flex;
+  gap: 1rem;
+  margin-top: 1rem;
+}
+
+.skeleton-action-button {
+  flex: 1;
+  height: 50px;
+  border-radius: 8px;
+  animation: skeleton-pulse 1.5s ease-in-out infinite;
+}
+
+[data-theme="dark"] .skeleton-action-button {
+  animation: skeleton-pulse-dark 1.5s ease-in-out infinite;
+}
+
+/* Homepage Skeleton */
+.skeleton-hero {
+  text-align: center;
+  padding: 4rem 0;
+}
+
+.skeleton-hero-title {
+  height: 60px;
+  width: 60%;
+  margin: 0 auto 2rem;
+  border-radius: 8px;
+  animation: skeleton-pulse 1.5s ease-in-out infinite;
+}
+
+[data-theme="dark"] .skeleton-hero-title {
+  animation: skeleton-pulse-dark 1.5s ease-in-out infinite;
+}
+
+.skeleton-hero-description {
+  height: 24px;
+  width: 40%;
+  margin: 0 auto 2rem;
+  border-radius: 6px;
+  animation: skeleton-pulse 1.5s ease-in-out infinite;
+}
+
+[data-theme="dark"] .skeleton-hero-description {
+  animation: skeleton-pulse-dark 1.5s ease-in-out infinite;
+}
+
+.skeleton-hero-buttons {
+  display: flex;
+  gap: 1rem;
+  justify-content: center;
+}
+
+.skeleton-hero-button {
+  width: 160px;
+  height: 50px;
+  border-radius: 8px;
+  animation: skeleton-pulse 1.5s ease-in-out infinite;
+}
+
+[data-theme="dark"] .skeleton-hero-button {
+  animation: skeleton-pulse-dark 1.5s ease-in-out infinite;
+}
+
+.skeleton-section-header {
+  text-align: center;
+  margin-bottom: 3rem;
+}
+
+.skeleton-section-title {
+  height: 40px;
+  width: 30%;
+  margin: 0 auto 1rem;
+  border-radius: 8px;
+  animation: skeleton-pulse 1.5s ease-in-out infinite;
+}
+
+[data-theme="dark"] .skeleton-section-title {
+  animation: skeleton-pulse-dark 1.5s ease-in-out infinite;
+}
+
+.skeleton-section-subtitle {
+  height: 20px;
+  width: 20%;
+  margin: 0 auto;
+  border-radius: 6px;
+  animation: skeleton-pulse 1.5s ease-in-out infinite;
+}
+
+[data-theme="dark"] .skeleton-section-subtitle {
+  animation: skeleton-pulse-dark 1.5s ease-in-out infinite;
+}
+
+/* Responsive Design */
+@media (max-width: 968px) {
+  .skeleton-product-detail {
+    grid-template-columns: 1fr;
+    gap: 2rem;
+    padding: 1.5rem;
+  }
+  
+  .skeleton-detail-image {
+    height: 400px;
+  }
+}
+
+@media (max-width: 768px) {
+  .skeleton-product-list {
+    grid-template-columns: 1fr;
+    gap: 1.5rem;
+  }
+  
+  .skeleton-hero-title {
+    width: 80%;
+    height: 50px;
+  }
+  
+  .skeleton-hero-description {
+    width: 60%;
+  }
+  
+  .skeleton-section-title {
+    width: 50%;
+  }
+  
+  .skeleton-section-subtitle {
+    width: 30%;
+  }
+  
+  .skeleton-product-detail {
+    padding: 1rem;
+  }
+  
+  .skeleton-detail-image {
+    height: 300px;
+  }
+}
